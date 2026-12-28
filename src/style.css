@@ -140,16 +140,12 @@ canvas {
   border-bottom: 1px solid rgba(48,78,111,.12);
 }
 
-.loading-brand-mark {
-  display: grid;
-  width: 42px;
-  height: 42px;
-  place-items: center;
-  border-radius: 14px;
-  background: var(--loading-yellow);
-  color: #18212b;
-  font: 800 21px/1 Arial, Helvetica, sans-serif;
-  box-shadow: 0 5px 12px rgba(190,137,0,.18);
+.loading-brand-logo {
+  display: block;
+  flex: 0 0 auto;
+  width: 112px;
+  height: 76px;
+  object-fit: contain;
 }
 
 .loading-brand-copy { display: grid; gap: 4px; color: #18212b; }
